@@ -12,7 +12,7 @@ struct AppPauserApp: App {
                 .environmentObject(appStore)
         } label: {
             Image(systemName: appStore.pausedCount > 0 ? "pause.circle.fill" : "pause.circle")
-                .accessibilityLabel("App Pauser")
+                .accessibilityLabel("Hold That App")
         }
         .menuBarExtraStyle(.window)
     }

@@ -26,11 +26,11 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		03A509CE6CD72B2520D27434 /* Hold That App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Hold That App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		45DD78F89B302EB0F2420BDF /* ProcessTreeController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessTreeController.swift; sourceTree = "<group>"; };
 		732CB90E48267FB51B4E494E /* PausedWindowDimmer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PausedWindowDimmer.swift; sourceTree = "<group>"; };
 		AD9CAA77A307E3EAEA37A45F /* AppPauserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPauserView.swift; sourceTree = "<group>"; };
 		AF57C9D9C24C3C211D757A4A /* AppPauserApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPauserApp.swift; sourceTree = "<group>"; };
-		CB8329D45A67E1E2730BAA65 /* AppPauser.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppPauser.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D73B83A9F0EE9E8172D6F5AC /* ProcessTreeControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessTreeControllerTests.swift; sourceTree = "<group>"; };
 		E5B12C463BC956AABE0CD35C /* AppPauserTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppPauserTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E942B069EA4FD192F7511EAB /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
@@ -40,8 +40,8 @@
 		2A96510E8E6E7FCB5C915D6E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				CB8329D45A67E1E2730BAA65 /* AppPauser.app */,
 				E5B12C463BC956AABE0CD35C /* AppPauserTests.xctest */,
+				03A509CE6CD72B2520D27434 /* Hold That App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -110,7 +110,7 @@
 			packageProductDependencies = (
 			);
 			productName = AppPauser;
-			productReference = CB8329D45A67E1E2730BAA65 /* AppPauser.app */;
+			productReference = 03A509CE6CD72B2520D27434 /* Hold That App.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -313,7 +313,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.kartikkhorwal.apppauser.tests;
 				SDKROOT = macosx;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AppPauser.app/Contents/MacOS/AppPauser";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hold That App.app/Contents/MacOS/Hold That App";
 			};
 			name = Release;
 		};
@@ -326,7 +326,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "App Pauser";
+				INFOPLIST_KEY_CFBundleDisplayName = "Hold That App";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -334,7 +334,8 @@
 					"@executable_path/../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.kartikkhorwal.apppauser;
-				PRODUCT_NAME = AppPauser;
+				PRODUCT_MODULE_NAME = AppPauser;
+				PRODUCT_NAME = "Hold That App";
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -348,7 +349,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "App Pauser";
+				INFOPLIST_KEY_CFBundleDisplayName = "Hold That App";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_LSUIElement = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -356,7 +357,8 @@
 					"@executable_path/../Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.kartikkhorwal.apppauser;
-				PRODUCT_NAME = AppPauser;
+				PRODUCT_MODULE_NAME = AppPauser;
+				PRODUCT_NAME = "Hold That App";
 				SDKROOT = macosx;
 			};
 			name = Debug;
@@ -375,7 +377,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.kartikkhorwal.apppauser.tests;
 				SDKROOT = macosx;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AppPauser.app/Contents/MacOS/AppPauser";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hold That App.app/Contents/MacOS/Hold That App";
 			};
 			name = Debug;
 		};

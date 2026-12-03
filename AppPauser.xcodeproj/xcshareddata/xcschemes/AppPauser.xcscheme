@@ -16,7 +16,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "4FE376ADAAF0B3728DD878B3"
-               BuildableName = "AppPauser.app"
+               BuildableName = "Hold That App.app"
                BlueprintName = "AppPauser"
                ReferencedContainer = "container:AppPauser.xcodeproj">
             </BuildableReference>
@@ -33,7 +33,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4FE376ADAAF0B3728DD878B3"
-            BuildableName = "AppPauser.app"
+            BuildableName = "Hold That App.app"
             BlueprintName = "AppPauser"
             ReferencedContainer = "container:AppPauser.xcodeproj">
          </BuildableReference>
@@ -69,7 +69,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4FE376ADAAF0B3728DD878B3"
-            BuildableName = "AppPauser.app"
+            BuildableName = "Hold That App.app"
             BlueprintName = "AppPauser"
             ReferencedContainer = "container:AppPauser.xcodeproj">
          </BuildableReference>
@@ -88,7 +88,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "4FE376ADAAF0B3728DD878B3"
-            BuildableName = "AppPauser.app"
+            BuildableName = "Hold That App.app"
             BlueprintName = "AppPauser"
             ReferencedContainer = "container:AppPauser.xcodeproj">
          </BuildableReference>

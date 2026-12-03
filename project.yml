@@ -13,15 +13,17 @@ settings:
 targets:
   AppPauser:
     type: application
+    productName: Hold That App
     platform: macOS
     sources:
       - AppPauser
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.kartikkhorwal.apppauser
-        PRODUCT_NAME: AppPauser
+        PRODUCT_NAME: Hold That App
+        PRODUCT_MODULE_NAME: AppPauser
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: App Pauser
+        INFOPLIST_KEY_CFBundleDisplayName: Hold That App
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
         INFOPLIST_KEY_LSUIElement: YES
         ENABLE_APP_SANDBOX: NO

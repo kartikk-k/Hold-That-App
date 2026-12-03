@@ -50,7 +50,7 @@ struct AppPauserView: View {
     private var header: some View {
         VStack(spacing: 8) {
             HStack {
-                Text("App Pauser")
+                Text("Hold That App")
                     .font(.headline)
 
                 Spacer()

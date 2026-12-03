@@ -1,6 +1,6 @@
 # Hold That App
 
-App Pauser is a macOS menu bar utility that freezes an app in place and lets you resume it with its windows and in-memory state intact. Requires macOS 14 or later.
+Hold That App is a macOS menu bar utility that freezes an app in place and lets you resume it with its windows and in-memory state intact. Requires macOS 14 or later.
 
 ## Use
 
@@ -10,7 +10,7 @@ The percentage next to an app includes its child processes, with 100% representi
 
 ## What pausing does
 
-App Pauser sends `SIGSTOP` to the app and its current child processes, then `SIGCONT` to resume them. Stopped processes stop consuming CPU time and retain their allocated memory. Any RAM savings depend on macOS compressing or swapping inactive pages under memory pressure.
+Hold That App sends `SIGSTOP` to the app and its current child processes, then `SIGCONT` to resume them. Stopped processes stop consuming CPU time and retain their allocated memory. Any RAM savings depend on macOS compressing or swapping inactive pages under memory pressure.
 
 ## Build
 
@@ -21,7 +21,7 @@ xcodebuild -project AppPauser.xcodeproj -scheme AppPauser -configuration Release
 open .derived/Build/Products/Release
 ```
 
-Drag `AppPauser.app` from that folder into Applications and open it. The Xcode project is included. If you edit `project.yml`, regenerate it with `xcodegen generate`.
+Drag `Hold That App.app` from that folder into Applications and open it. The Xcode project is included. If you edit `project.yml`, regenerate it with `xcodegen generate`.
 
 The app intentionally runs outside the App Sandbox because macOS does not allow
 a sandboxed app to signal arbitrary user-owned processes.
