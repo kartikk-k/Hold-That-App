@@ -1,0 +1,45 @@
+name: AppPauser
+options:
+  bundleIdPrefix: com.kartikkhorwal
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    ENABLE_HARDENED_RUNTIME: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  AppPauser:
+    type: application
+    platform: macOS
+    sources:
+      - AppPauser
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kartikkhorwal.apppauser
+        PRODUCT_NAME: AppPauser
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: App Pauser
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_LSUIElement: YES
+        ENABLE_APP_SANDBOX: NO
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGNING_ALLOWED: YES
+    scheme:
+      testTargets:
+        - AppPauserTests
+  AppPauserTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - AppPauserTests
+    dependencies:
+      - target: AppPauser
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kartikkhorwal.apppauser.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "-"
+

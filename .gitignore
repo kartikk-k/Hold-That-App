@@ -1,0 +1,4 @@
+.derived/
+xcuserdata/
+*.xcuserstate
+.DS_Store
